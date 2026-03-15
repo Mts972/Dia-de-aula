@@ -1,0 +1,35 @@
+algoritmo "Qual sua dia de aula ?"
+
+var
+ curso: caractere
+ unidade: caractere
+ departamento: caractere
+
+inicio
+ escreval("por gentileza digite sua departamento: ")
+ leia(departamento)
+
+ escreval("digite sua unidade: ")
+ leia (unidade)
+
+ escreval("digite seu curso: ")
+ leia(curso)
+
+ se (departamento = "tecnologia" e unidade = "suzano" e curso = "logica")entao
+ escreval ("sua aula é terça")
+ fimse
+
+ se (departamento = "tecnologia" e unidade = "suzano" e curso = "programacao")entao
+ escreval ("sua aula é quinta")
+ fimse
+
+ se (departamento = "tecnologia" e unidade = "itaquera" e curso = "mobile")entao
+ escreval ("sua aula é sexta")
+ fimse
+
+ se (departamento <> "tecnologia" ou unidade <> "suzano" ou unidade <> "itaquera" ou curso <> "logica" ou curso <> "programacao" ou 
+ curso <> "mobile") entao
+
+ escreval ("sua aula não se encontra no sistema ")
+ fimse
+fimalgoritmo
